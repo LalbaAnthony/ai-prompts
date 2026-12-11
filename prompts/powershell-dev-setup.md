@@ -19,7 +19,7 @@ Requirements:
 Example:
 ```ps1
 Copy-Item ".env.example" ".env"
-git config core.hooksPath .githooks
-npm install
-npm run docker:dev
+npm ci
+npx playwright install chromium webkit
+docker compose --profile dev up --build --watch
 ```
